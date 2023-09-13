@@ -3,7 +3,7 @@ Welcome to the INF2001 Introduction to Software Engineering project wiki for gro
 
 Currently, the coach company operates a fleet of twenty-six luxurious double-decker Scania AB coaches across four routes from Singapore to Malaysia and vice-versa. The staff members of the coach company consists of **IT Administrators** that manage the backend infrastructure of the workload management system, **Managers** that will be able to view and assign workload to employees, and finally **Staff Employees** that consist of coach captains and crew members. The team intends to implement a web-based application in accordance to initial and client requirements to produce an well designed, intuitive and scalable workload management system.
 
-In general, our web-based solution should be able to:
+In general, our web-based solution should accomplish the following:
 * The app should be Web-based in a language of your choosing.
 * The manager should be able to visualise the staff workload immediately on the landing page.
 * The manager should be able to allocate jobs to staff for one week at a time.
